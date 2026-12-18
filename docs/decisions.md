@@ -28,8 +28,11 @@ syllabus item is dropped. IDs of unchanged topics stay the same.
 | 2026-12-18 | T11 (Deadlocks) split into T11a conditions and modeling, T11b prevention and avoidance, T11c detection and recovery. | One topic covered most of Unit 4, too broad to guide study. The Ostrich algorithm and "method of handling" go in T11b because they are ways of handling deadlock. |
 | 2026-12-18 | T31 (Distributed OS) split into T31a basics, T31b communication and RPC, T31c clock synchronization. | One topic covered all of Unit 9. "Process in Distribution System" goes in T31a because it is neither communication nor clock synchronization. |
 | 2026-12-18 | T09 (numerical examples on scheduling) merged into T08 (Process Scheduling). | It is a question style, not a separate topic; `question_type` already records it. |
+| 2026-12-18 | Thrashing and "numerical examples on page replacement" moved from T17 to T16. T16 renamed "Virtual Memory: Demand Paging, Page Replacement and Thrashing", T17 renamed "Virtual Memory: Segmentation". | Thrashing is caused by excessive page faults, and the numerical examples are a question style. T17 mixed unrelated items. |
 
 **Teaching hours** are estimates: the syllabus gives hours per section, and these are
 shared equally between the section's topics (shared again after each split or merge).
 
-**Status:** not frozen yet. T17 is still under discussion.
+**Status: frozen on 2026-12-18 with 35 topics**, before the gold set was made and before any
+question was mapped. A test fails if an ID, unit, name or description changes. Keywords
+can still be edited.
