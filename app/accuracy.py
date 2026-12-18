@@ -1,12 +1,13 @@
-"""Accuracy page: the frozen predictions against the real Dec 2026 paper.
+"""Model accuracy: the Dec 2026 holdout test, then the check on past papers.
 
-Reads the saved results in reports/holdout/ and never rescores anything.
+Reads saved results only and never rescores anything.
 """
 from pathlib import Path
 
-import altair as alt
 import pandas as pd
 import streamlit as st
+
+import common
 
 FOLDER = Path(__file__).resolve().parent.parent / "reports" / "holdout"
 REPORT = ("https://github.com/samriddhakunwar/exam-pattern-analyzer/blob/main/reports/"
@@ -34,7 +35,8 @@ def load(name: str) -> pd.DataFrame:
 metrics = load("metrics")
 main = metrics[metrics["run"] == "main 75/25"].set_index("method").loc[list(NAMES)]
 
-st.title("Accuracy: Numerical Methods, Dec 2026")
+st.title("Model accuracy")
+st.header("Test on the real Dec 2026 paper")
 st.markdown(
     f"**The predicted paper got {main.at['model', 'slots_asked']:.0f} of its 10 topics right.** "
     f"Random picking averages {main.at['random', 'slots_asked']:.1f}, and counting how often topics "
@@ -44,18 +46,18 @@ st.warning("**This is one paper and not a fully blind test.** There is no good e
            "project owner had sat this exam, and an AI assistant that had seen the paper helped "
            f"with the plan, labels and weights. [Full report and disclosure]({REPORT})")
 
-bars = main["slots_asked"].rename(index=NAMES).rename_axis("method").reset_index()
-base = alt.Chart(bars, title="Predicted topics that were asked (of 10)").encode(
-    y=alt.Y("method", sort=None, title=None, axis=alt.Axis(labelLimit=200, ticks=False)),
-    x=alt.X("slots_asked", title=None, scale=alt.Scale(domain=[0, 10]),
-            axis=alt.Axis(values=[0, 2, 4, 6, 8, 10], format="d")),
-    tooltip=[alt.Tooltip("method", title="Method"),
-             alt.Tooltip("slots_asked", title="Topics asked", format=".1f")])
-st.altair_chart(base.mark_bar(size=22, cornerRadiusEnd=4).encode(
-    color=alt.condition("datum.method == 'Model'", alt.value("#2a78d6"), alt.value("#a9a9a9")))
-    + base.mark_text(align="left", dx=6, fontSize=13, color="#808080").encode(text=alt.Text("slots_asked", format=".1f")),
-    height=220)
+common.bars(main["slots_asked"].rename(index=NAMES).rename_axis("name").reset_index(name="value"),
+            "Predicted topics that were asked (of 10)", 10, highlight="Model")
 
+with st.expander("What do the measures mean?"):
+    st.markdown("""
+- **Asked topics in the top 10:** of all topics in the real paper, the share ranked 1–10.
+- **Marks on topics in the top 10:** the share of the paper's marks on those topics.
+- **Predicted topics asked:** how many of the 10 topics in the predicted paper appeared.
+- **Exact method matches:** the same, but the topic must be a question's main topic.
+- **Frequency only** ranks topics by how many past papers had them, **Syllabus hours only** by
+  teaching hours, and **Random** shuffles them. A useful model should beat all three.
+""")
 st.subheader("All measures")
 shares = (100 * main[list(SHARES)].astype(float)).round().astype(int).astype(str) + "%"
 counts = main[list(COUNTS)].astype(float).map("{:.1f}".format)
@@ -97,3 +99,16 @@ units = load("units").rename(columns={
     "syllabus_hours": "Teaching hours %", "error": "Error (points)"})
 st.dataframe(units.round(1), hide_index=True)
 st.caption("Teaching hours alone matched the real split between units far better than the model did.")
+
+st.header("Check on past papers")
+st.write("Each of the 5 past papers was predicted from the other 4. These are the averages.")
+past = common.read(f"data/processed/{common.SUBJECT}/leave_one_out.csv")
+past = past[past["split"] == "main"].groupby("method")[["hit@10", "coverage@10", "slots_asked"]].mean()
+past = past.loc[list(NAMES)].rename(index=NAMES).rename_axis("Method")
+st.table(pd.DataFrame({
+    "Asked topics in the top 10": (100 * past["hit@10"]).map("{:.0f}%".format),
+    "Marks on topics in the top 10": (100 * past["coverage@10"]).map("{:.0f}%".format),
+    "Predicted topics asked (of 10)": past["slots_asked"].map("{:.1f}".format)}))
+st.write("The model beats random, but is not clearly better than frequency. The exam years are "
+         "unknown, so later papers may be used to predict earlier ones. This shows how stable topics "
+         "are, not how well the model forecasts.")

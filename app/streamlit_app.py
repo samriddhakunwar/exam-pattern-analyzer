@@ -1,16 +1,16 @@
-"""Streamlit entry point. The other pages are built in Phase 5."""
+"""Streamlit entry point: page list and sidebar."""
 import streamlit as st
 
-
-def home() -> None:
-    """Short introduction until the Phase 5 pages exist."""
-    st.title("Exam Pattern Analyzer")
-    st.write("Finds patterns in past exam papers and ranks the topics likely to come up. "
-             "It is a study-planning tool and does not predict exact questions.")
-    st.info("More pages are under construction. The accuracy page shows how the Numerical Methods "
-            "predictions compared with the real Dec 2026 paper.")
-
-
 st.set_page_config(page_title="Exam Pattern Analyzer", layout="wide")
-st.navigation([st.Page(home, title="Home"),
-               st.Page("accuracy.py", title="Accuracy (Dec 2026 holdout)")]).run()
+page = st.navigation([
+    st.Page("home.py", title="Home", icon=":material/home:", default=True),
+    st.Page("overview.py", title="Overview", icon=":material/dashboard:"),
+    st.Page("heatmap.py", title="Topic heatmap", icon=":material/grid_on:"),
+    st.Page("predictions.py", title="Predictions", icon=":material/format_list_numbered:"),
+    st.Page("accuracy.py", title="Model accuracy", icon=":material/fact_check:"),
+    st.Page("upload.py", title="Upload your own (beta)", icon=":material/upload_file:"),
+    st.Page("methodology.py", title="Methodology", icon=":material/menu_book:"),
+])
+st.sidebar.markdown("Made by **Samriddha Kunwar**  \n"
+                    "[Code on GitHub](https://github.com/samriddhakunwar/exam-pattern-analyzer)")
+page.run()

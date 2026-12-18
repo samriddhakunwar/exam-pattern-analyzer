@@ -25,6 +25,24 @@ Put the syllabus and papers in `data/raw/<subject>/`, then run a step:
 python run_pipeline.py extract --subject <subject>
 ```
 
+## The app
+
+```powershell
+streamlit run app/streamlit_app.py
+```
+
+| Page | What it shows |
+|---|---|
+| Overview | Marks per unit in each paper, marks against teaching hours, topics never asked |
+| Topic heatmap | Marks per topic in each paper, with unit and question type filters |
+| Predictions | The frozen Dec 2026 ranking, why each topic has its rank, and the predicted paper |
+| Model accuracy | The Dec 2026 test and the check on past papers, against three baselines |
+| Upload your own (beta) | Reads a syllabus and papers (PDF), lets you correct the topics, then shows the same charts |
+| Methodology | Data, matching, score and limitations |
+
+Uploads are processed in memory and not saved. They need selectable text and the Tribhuvan
+University layout (Group B, Group C). Rankings for uploaded subjects are not tested.
+
 ## Mapping questions to topics (Numerical Methods)
 
 Each question gets one or two of 35 syllabus topics. Keywords are tried first, and a small

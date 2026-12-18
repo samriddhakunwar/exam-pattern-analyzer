@@ -25,4 +25,4 @@ def test_all_runs_steps_in_order(monkeypatch, tmp_path):
         monkeypatch.setattr(f"{module}.run", lambda subject, m=module: calls.append(m))
     assert run_pipeline.main(["all", "--subject", "demo"]) == 0
     assert calls == ["src.extract", "src.parse", "src.mapping", "src.features", "src.backtest",
-                     "src.predict"]
+                     "src.predict", "src.export"]

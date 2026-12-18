@@ -18,6 +18,7 @@ STEPS = {
     "features": "src.features",
     "backtest": "src.backtest",
     "predict": "src.predict",
+    "export": "src.export",
 }
 
 

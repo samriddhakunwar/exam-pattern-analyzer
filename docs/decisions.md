@@ -120,3 +120,11 @@ logged here, and its numbers are labelled "after seeing the holdout".
 | 2026-12-18 | The report also shows results for 50/50 marks and for the Q11 topics in the other order. | Both choices affect the score. |
 | 2026-12-18 | Result: 6 of 10 predicted topics asked, against 4.7 for frequency and 3.2 for random. | One paper, not fully blind. No good evidence that the model beats frequency. |
 | 2026-12-18 | The owner and the AI assistant in a separate chat had seen the paper before the predictions were made. | Disclosed in `reports/holdout_report_dec_2026.md`. |
+
+## App
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | The app reads `question_marks.csv` (question IDs, topics and marks), written by a new `export` step. | `questions.csv` has the question text and is not published, so a deployed app would not have it. |
+| 2026-12-18 | Charts use Altair instead of the planned Plotly. | It comes with Streamlit and has the tooltips needed, so there is one less dependency. |
+| 2026-12-18 | The optional AI practice paper page is not built. | It needs a paid API key, and the predicted paper already has original sample questions. |
+| 2026-12-18 | No subject selector yet. | Only Numerical Methods has results. |
