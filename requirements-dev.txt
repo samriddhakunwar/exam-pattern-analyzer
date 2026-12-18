@@ -1,2 +1,4 @@
 -r requirements.txt
 pytest==9.2.0
+# Optional: OCR for scanned pages (also needs the Tesseract program)
+pytesseract==0.3.13

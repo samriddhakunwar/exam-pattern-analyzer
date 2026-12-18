@@ -38,3 +38,10 @@ before every phase).
 - `python run_pipeline.py <extract|parse|map|features|backtest|all> --subject <name>`
 - `python -m pytest`
 - `streamlit run app/streamlit_app.py`
+
+## Decisions
+- `data/raw/` is never committed. Cleaned CSVs in `data/processed/` are, for the demo app;
+  the README credits the source.
+- No `pdf2image`: `pdfplumber` renders pages for OCR, which is an optional extra.
+- `papers.csv` holds each paper's year, exam type and marks per question. The user fills in
+  what the papers don't print.

@@ -19,6 +19,7 @@ __pycache__/
 .cache/
 *.npy
 data/processed/*/raw_text/
+*.new.csv
 
 # Raw papers: ignored until we decide they are safe to publish
 data/raw/*
