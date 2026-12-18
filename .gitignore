@@ -22,6 +22,7 @@ __pycache__/
 data/processed/*/raw_text/
 data/processed/*/questions.csv
 data/processed/*/gold_sheet.csv
+data/processed/*/holdout/
 *.new.csv
 
 # Raw papers: ignored until we decide they are safe to publish

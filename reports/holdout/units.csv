@@ -1,0 +1,7 @@
+unit,predicted,actual,syllabus_hours,error
+1. Solution of Nonlinear Equations,30.7692,23.0769,22.2124,7.6923
+2. Interpolation and Approximation,23.0769,15.3846,17.7255,7.6923
+3. Numerical Differentiation and Integration,0.0,15.3846,11.0618,-15.3846
+4. Solution of Linear Algebraic Equations,23.0769,23.0769,22.2346,0.0
+5. Solution of Ordinary Differential Equations,7.6923,15.3846,15.6375,-7.6923
+6. Solution of Partial Differential Equations,15.3846,7.6923,11.1284,7.6923

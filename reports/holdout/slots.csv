@@ -1,0 +1,11 @@
+slot,group,topic_id,method,predicted_type,asked_in,main_topic,type_match,group_match
+Q2,B,N01,Errors in Computing,numerical,,False,False,False
+Q3,B,N02,Bisection Method,numerical,P2026-Q2,True,True,True
+Q4,B,N08,Newton Forward/Backward Difference Interpolation,theory,,False,False,False
+Q5,B,N20,Gauss-Jordan Method,numerical,,False,False,False
+Q6,B,N28,Euler's Method,numerical,P2026-Q6,True,True,True
+Q7,B,N34,Laplace Equation,numerical,,False,False,False
+Q8,B,N35,Poisson Equation,numerical,P2026-Q8,True,True,True
+Q9,C,N04,Newton-Raphson Method,numerical,P2026-Q9,True,False,True
+Q10,C,N11,Least Squares Fitting (Linear and Non-linear),numerical,P2026-Q4,True,True,False
+Q11,C,N21,LU Factorization,numerical,P2026-Q11,True,True,True

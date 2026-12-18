@@ -1,0 +1,12 @@
+question_id,group,question_type,topic_id,rank,confidence,method,verified
+P2026-Q2,B,numerical-short,N02,1,high,keyword,y
+P2026-Q3,B,numerical-short,N09,1,high,keyword,y
+P2026-Q4,B,numerical-short,N11,1,high,reviewed,y
+P2026-Q5,B,numerical-short,N24,1,high,keyword,y
+P2026-Q6,B,numerical-short,N28,1,high,keyword,y
+P2026-Q7,B,program-short,N30,1,high,reviewed,y
+P2026-Q8,B,numerical-short,N35,1,high,reviewed,y
+P2026-Q9,C,program-long,N04,1,high,keyword,y
+P2026-Q10,C,numerical-long,N15,1,high,keyword,y
+P2026-Q11,C,numerical-long,N21,1,high,reviewed,y
+P2026-Q11,C,numerical-long,N18,2,high,reviewed,y

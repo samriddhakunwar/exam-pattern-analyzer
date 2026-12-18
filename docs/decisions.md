@@ -109,3 +109,14 @@ Run on 2026-12-18 after the rules above were fixed. Nothing was tuned afterwards
 | 2026-12-18 | Model vs frequency baseline: topics in the top 10, 38% vs 41%; marks covered by the top 10, 40% vs 40%; predicted slots asked, 5.2 vs 5.4 of 10. Random: 29%, 29%, 3.8. | The model beats random but is not clearly better than counting how often topics appear. Reported as it is. |
 | 2026-12-18 | 50/50 marks rule: the conclusion is the same. 9 of the top 10 topics match, and one predicted slot changes (trapezoidal rule instead of bisection). | 75/25 stays the main result. |
 | 2026-12-18 | The predicted paper has no integration question, although the trapezoidal rule is in 4 of 5 papers, and has both Laplace and Poisson, which never appear in the same past paper. | Known weaknesses of the slot rule. Not changed, because fixing them after seeing results would be tuning. |
+
+## Dec 2026 holdout
+Scored once on 2026-12-18 against the tag `predictions-dec-2026`. Any later change to the model is
+logged here, and its numbers are labelled "after seeing the holdout".
+
+| Date | Decision or finding | Reason |
+|---|---|---|
+| 2026-12-18 | Four mappings corrected after review and before scoring: Q4 N11 only; Q7 N30; Q8 N35; Q11 N21 then N18. | "RK" and the misspelled "poison's" matched no topic keyword, and Q4 asks nothing about interpolation. Q11 follows the paper 2 Q9 rule: the later part carries more marks. |
+| 2026-12-18 | The report also shows results for 50/50 marks and for the Q11 topics in the other order. | Both choices affect the score. |
+| 2026-12-18 | Result: 6 of 10 predicted topics asked, against 4.7 for frequency and 3.2 for random. | One paper, not fully blind. No good evidence that the model beats frequency. |
+| 2026-12-18 | The owner and the AI assistant in a separate chat had seen the paper before the predictions were made. | Disclosed in `reports/holdout_report_dec_2026.md`. |

@@ -1,0 +1,12 @@
+question_id,asked_group,question_type,topic_id,topic_order,topic_marks,topic_name,predicted_rank,predicted_slot,predicted_group,predicted_type
+P2026-Q2,B,numerical-short,N02,1,5.0,Bisection Method,2,Q3,B,numerical
+P2026-Q3,B,numerical-short,N09,1,5.0,Newton Divided Difference Interpolation,24,,,
+P2026-Q4,B,numerical-short,N11,1,5.0,Least Squares Fitting (Linear and Non-linear),4,Q10,C,numerical
+P2026-Q5,B,numerical-short,N24,1,5.0,Power Method (Eigenvalues),15,,,
+P2026-Q6,B,numerical-short,N28,1,5.0,Euler's Method,21,Q6,B,numerical
+P2026-Q7,B,program-short,N30,1,5.0,Runge-Kutta Methods,27,,,
+P2026-Q8,B,numerical-short,N35,1,5.0,Poisson Equation,19,Q8,B,numerical
+P2026-Q9,C,program-long,N04,1,10.0,Newton-Raphson Method,1,Q9,C,numerical
+P2026-Q10,C,numerical-long,N15,1,10.0,Simpson's 3/8 Rule,14,,,
+P2026-Q11,C,numerical-long,N21,1,7.5,LU Factorization,5,Q11,C,numerical
+P2026-Q11,C,numerical-long,N18,2,2.5,"Matrix Properties, Consistency and Conditioning",22,,,

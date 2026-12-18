@@ -7,8 +7,8 @@ comes with an explanation and a backtested accuracy figure.
 It is a study-planning tool. It does not predict exact questions.
 
 **Status:** questions from 5 Numerical Methods (CACS 252) papers are parsed and mapped to
-topics, and predictions for the Dec 2026 paper are made. They have not been tested against that
-paper yet. Operating System (CACS 251) is paused.
+topics, and predictions for the Dec 2026 paper were frozen and then
+[compared with the real paper](#holdout-test-dec-2026). Operating System (CACS 251) is paused.
 
 ## Setup (Windows, Python 3.11)
 
@@ -42,8 +42,8 @@ Without the 6 labels marked low-confidence, the method used gets 16 of 19 (84%) 
 
 Gold labels were drafted with an AI assistant from the question text and reviewed by me; they
 are independent of the project's mapping model. Keywords were written after reading papers
-1–5, so accuracy on new papers may be lower. The Dec 2026 holdout is the first unseen test of
-the mapping.
+1–5, so accuracy on new papers may be lower. On the Dec 2026 paper, the first one not used to
+write the keywords, the main topic was right for 7 of 10 questions before review.
 
 **Why mapping is hard**
 
@@ -83,6 +83,32 @@ conclusion.
 
 Marks are printed only in paper 2. For the other papers they are imputed (5 per Group B question,
 10 per Group C). Papers 3–5 are typed copies that have not been verified as real past papers.
+
+## Holdout test (Dec 2026)
+
+The predictions were frozen at the tag `predictions-dec-2026`, then compared once with the real
+paper. **6 of the 10 predicted topics were asked.**
+
+| | Predicted topics asked (of 10) | Marks covered by the top 10 | Asked topics in the top 15 | Error in marks share per unit (points, lower is better) |
+|---|---|---|---|---|
+| **Model** | 6 | 42% | 55% | 7.7 |
+| Frequency only | 4.7 | 38% | 59% | 10.9 |
+| Syllabus hours only | 3.8 | 37% | 55% | 2.0 |
+| Random | 3.2 | 29% | 43% | 9.2 |
+
+**There is no good evidence yet that the model beats simply counting how often topics appear.**
+
+- **One paper:** a single question more or less would change these figures noticeably.
+- **Not fully blind:** I had sat this exam before the project started. The AI assistant that wrote
+  the Numerical Methods plan, drafted the gold labels and advised on the weights had also seen the
+  paper. The predictions were built by a separate AI coding assistant that had not opened it.
+- **Depends on the marks rule:** with 50/50 sharing, the model gets 5 topics and covers the same
+  marks in the top 10 as frequency.
+- **Missed:** no integration question was predicted, but Simpson's 3/8 was asked for 10 marks.
+
+The [full report](reports/holdout_report_dec_2026.md) has every question, all measures and who had
+seen the paper. The same results are on the app's accuracy page:
+`streamlit run app/streamlit_app.py`.
 
 ## Data notes (Operating System)
 
