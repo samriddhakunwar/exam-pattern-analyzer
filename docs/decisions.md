@@ -57,3 +57,21 @@ Plan: `docs/NM_PLAN.md`. Operating System is paused while this is done.
 | 2026-12-18 | P3-Q8 and P4-Q10 (part a) are `has_missing_data=true`. They are kept and mapped by topic only. | The figure is illegible and the data table is not printed. |
 | 2026-12-18 | P4-Q8's parts, printed a), a), b), are labelled a, b, c. | Question IDs must be unique. |
 | 2026-12-18 | Question types are numerical, theory or program (algorithm/program), set by simple wording rules. | The predicted paper needs these three types. |
+
+## Topics
+**Status: frozen on 2026-12-18 with 35 method-level topics**, before the gold set was made and
+before any question was mapped. A test fails if an ID, unit, name or description changes.
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | Topics are methods (N01–N35), built from the 38 items in the syllabus text. Every item is covered, and each topic is in one unit. | Questions name methods, so method-level topics are the most useful for study. |
+| 2026-12-18 | The numerical integration item is split into trapezoidal, Simpson's 1/3 and Simpson's 3/8. Difference and divided-difference interpolation, Jacobi and Gauss-Seidel, and Laplace and Poisson are also separate. | They are asked as separate methods. |
+| 2026-12-18 | "Basics" topics added: N06, N18, N25 and N33. | The syllabus lists these items, and they are not tied to one method. |
+| 2026-12-18 | Matrix inverse is part of N19 (Gauss elimination), systems of nonlinear equations part of N04 (Newton-Raphson), and types of equation part of N01. Boundary value problems and the shooting method are one topic (N32). | Keeps the list at 35. The syllabus itself ties matrix inverse to Gauss elimination. |
+| 2026-12-18 | Teaching hours are estimates: each unit's hours shared equally between its topics. | The syllabus only gives hours per unit. |
+| 2026-12-18 | Limitation: papers 1–5 had been read before the topics and keywords were written. | Mapping accuracy on these papers may be slightly higher than on an unseen paper. |
+
+## Gold set
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | 25 questions, 5 chosen at random from each paper (fixed seed), up to 2 topics each. | Set in the plan. Sampling by paper keeps all five represented. |

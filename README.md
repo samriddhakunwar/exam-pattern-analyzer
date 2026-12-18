@@ -47,5 +47,5 @@ Any result based on one test paper is labelled **single test, illustrative**.
 
 ## Data source
 
-Question papers: Tribhuvan University, FOHSS (BCA, CACS 251). Copies obtained via Uni
+Question papers: Tribhuvan University, FOHSS (BCA, CACS 251 and CACS 252). Copies obtained via Uni
 Bytes. Full question text is not redistributed; only derived topic-level data is published.

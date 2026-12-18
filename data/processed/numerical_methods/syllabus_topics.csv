@@ -1,39 +1,36 @@
 topic_id,unit,topic_name,description,keywords,teaching_hours,active
-T01,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: Types of Equation,Types of Equation,types of equation,1.43,y
-T02,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: Errors in Computing,Errors in Computing,errors in computing,1.43,y
-T03,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: The Bisection Method,The Bisection Method,the bisection method,1.43,y
-T04,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: The Method of False Position,The Method of False Position,the method of false position,1.43,y
-T05,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: Newton- Raphson Method,Newton- Raphson Method,newton- raphson method,1.43,y
-T06,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: Solution of System of Nonlinear Equation,Solution of System of Nonlinear Equation,solution of system of nonlinear equation,1.43,y
-T07,1. Solution of Nonlinear Equations,Solution of Nonlinear Equations: Fixed Point Iteration and Convergence,Fixed Point Iteration and Convergence,fixed point iteration and convergence,1.43,y
-T08,2. Interpolation and Approximation,Interpolation and Approximation: Errors in Polynomial Interpolation,Errors in Polynomial Interpolation,errors in polynomial interpolation,1.6,y
-T09,2. Interpolation and Approximation,Interpolation and Approximation: Lagrange's Polynomials,Lagrange's Polynomials,lagrange's polynomials,1.6,y
-T10,2. Interpolation and Approximation,Interpolation and Approximation: Newton's Interpolation using Difference and Divided Differences,Newton's Interpolation using Difference and Divided Differences,newton's interpolation using difference and divided differences,1.6,y
-T11,2. Interpolation and Approximation,Interpolation and Approximation: Cubic Spline Interpolation,Cubic Spline Interpolation,cubic spline interpolation,1.6,y
-T12,2. Interpolation and Approximation,Interpolation and Approximation: Least Squares Method for Linear and Non-linear Data,Least Squares Method for Linear and Non-linear Data,least squares method for linear and non-linear data,1.6,y
-T13,3. Numerical Differentiation and Integration,Numerical Differentiation and Integration: Introduction to Numerical Differentiation,Introduction to Numerical Differentiation,introduction to numerical differentiation,1.0,y
-T14,3. Numerical Differentiation and Integration,Numerical Differentiation and Integration: Newton's Differentiation Formulas,Newton's Differentiation Formulas,newton's differentiation formulas,1.0,y
-T15,3. Numerical Differentiation and Integration,Numerical Differentiation and Integration: Numerical Integration,"Numerical Integration (Trapezoidal Rule, Simpson's 1/3 rule, 3/8 rule)",numerical integration; trapezoidal rule; simpson's 1/3 rule; 3/8 rule,1.0,y
-T16,3. Numerical Differentiation and Integration,Numerical Differentiation and Integration: Romberg Integration,Romberg Integration,romberg integration,1.0,y
-T17,3. Numerical Differentiation and Integration,Numerical Differentiation and Integration: Numerical Double Integration,Numerical Double Integration,numerical double integration,1.0,y
-T18,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Review of the existence of solutions and properties of matrices,Review of the existence of solutions and properties of matrices,review of the existence of solutions and properties of matrices,1.25,y
-T19,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Consistency of a Linear System of Equations,Consistency of a Linear System of Equations,consistency of a linear system of equations,1.25,y
-T20,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Gaussian Elimination Method,Gaussian Elimination Method,gaussian elimination method,1.25,y
-T21,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Gauss-Jordan Method,Gauss-Jordan Method,gauss-jordan method,1.25,y
-T22,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Inverse of matrix using Gauss Elimination Method,Inverse of matrix using Gauss Elimination Method,inverse of matrix using gauss elimination method,1.25,y
-T23,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Method of factorization,Method of factorization,method of factorization,1.25,y
-T24,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Iterative Methods,Iterative Methods(Jacobi & Gauss-Seidel Iteration),iterative methods; jacobi & gauss-seidel iteration,1.25,y
-T25,4. Solution of Linear Algebraic Equations,Solution of Linear Algebraic Equations: Power Method,Power Method,power method,1.25,y
-T26,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Introduction to Differential Equations,Introduction to Differential Equations,introduction to differential equations,0.7,y
-T27,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Initial Value Problem,Initial Value Problem,initial value problem,0.7,y
-T28,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Taylor Series Method,Taylor Series Method,taylor series method,0.7,y
-T29,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Picard's Method,Picard's Method,picard's method,0.7,y
-T30,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Euler's Method and Its Accuracy,Euler's Method and Its Accuracy,euler's method and its accuracy,0.7,y
-T31,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Heun's method,Heun's method,heun's method,0.7,y
-T32,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Runge-Kutta Methods,Runge-Kutta Methods,runge-kutta methods,0.7,y
-T33,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Solution of Higher Order Equations,Solution of Higher Order Equations,solution of higher order equations,0.7,y
-T34,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Boundary Value Problems,Boundary Value Problems,boundary value problems,0.7,y
-T35,5. Solution of Ordinary Differential Equations,Solution of Ordinary Differential Equations: Shooting Method and Its Algorithm,Shooting Method and Its Algorithm,shooting method and its algorithm,0.7,y
-T36,6. Solution of Partial Differential Equations,Solution of Partial Differential Equations: Introduction to Partial Differential Equations,Introduction to Partial Differential Equations,introduction to partial differential equations,1.67,y
-T37,6. Solution of Partial Differential Equations,Solution of Partial Differential Equations: Deriving Difference Equations,Deriving Difference Equations,deriving difference equations,1.67,y
-T38,6. Solution of Partial Differential Equations,Solution of Partial Differential Equations: Laplacian Equation and Poisson's Equation,Laplacian Equation and Poisson's Equation,laplacian equation and poisson's equation,1.67,y
+N01,1. Solution of Nonlinear Equations,Errors in Computing,Errors in Computing; Types of Equation,error; absolute error; relative error; true error; round-off error; truncation error; types of equation,2.0,y
+N02,1. Solution of Nonlinear Equations,Bisection Method,The Bisection Method,bisection; half-interval,2.0,y
+N03,1. Solution of Nonlinear Equations,False Position Method,The Method of False Position,false position; regula falsi,2.0,y
+N04,1. Solution of Nonlinear Equations,Newton-Raphson Method,Newton- Raphson Method; Solution of System of Nonlinear Equation,newton-raphson; newton raphson; n-r method; system of nonlinear equations,2.0,y
+N05,1. Solution of Nonlinear Equations,Fixed Point Iteration,Fixed Point Iteration and Convergence,fixed point; iteration and convergence,2.0,y
+N06,2. Interpolation and Approximation,Interpolation Basics and Errors,Errors in Polynomial Interpolation,interpolation; approximation; regression; linear interpolation; errors in polynomial interpolation,1.33,y
+N07,2. Interpolation and Approximation,Lagrange Interpolation,Lagrange's Polynomials,lagrange,1.33,y
+N08,2. Interpolation and Approximation,Newton Forward/Backward Difference Interpolation,Newton's Interpolation using Difference and Divided Differences,newton's forward; newton's backward; forward difference; backward difference; difference table,1.33,y
+N09,2. Interpolation and Approximation,Newton Divided Difference Interpolation,Newton's Interpolation using Difference and Divided Differences,divided difference,1.33,y
+N10,2. Interpolation and Approximation,Cubic Spline Interpolation,Cubic Spline Interpolation,cubic spline; spline,1.33,y
+N11,2. Interpolation and Approximation,Least Squares Fitting (Linear and Non-linear),Least Squares Method for Linear and Non-linear Data,least squares; least square; curve fitting; fit a straight line; regression line,1.33,y
+N12,3. Numerical Differentiation and Integration,Numerical Differentiation,Introduction to Numerical Differentiation; Newton's Differentiation Formulas,numerical differentiation; newton's differentiation formulas; derivative from a table; velocity; acceleration,0.83,y
+N13,3. Numerical Differentiation and Integration,Trapezoidal Rule,"Numerical Integration (Trapezoidal Rule, Simpson's 1/3 rule, 3/8 rule)",trapezoidal; trapezium,0.83,y
+N14,3. Numerical Differentiation and Integration,Simpson's 1/3 Rule,"Numerical Integration (Trapezoidal Rule, Simpson's 1/3 rule, 3/8 rule)",simpson's 1/3; simpson 1/3,0.83,y
+N15,3. Numerical Differentiation and Integration,Simpson's 3/8 Rule,"Numerical Integration (Trapezoidal Rule, Simpson's 1/3 rule, 3/8 rule)",simpson's 3/8; simpson 3/8,0.83,y
+N16,3. Numerical Differentiation and Integration,Romberg Integration,Romberg Integration,romberg,0.83,y
+N17,3. Numerical Differentiation and Integration,Numerical Double Integration,Numerical Double Integration,double integration; double integral,0.83,y
+N18,4. Solution of Linear Algebraic Equations,"Matrix Properties, Consistency and Conditioning",Review of the existence of solutions and properties of matrices; Consistency of a Linear System of Equations,existence of solutions; properties of matrices; consistency; ill condition; well condition,1.43,y
+N19,4. Solution of Linear Algebraic Equations,Gauss Elimination (incl. Matrix Inverse),Gaussian Elimination Method; Inverse of matrix using Gauss Elimination Method,gauss elimination; gaussian elimination; inverse of matrix; matrix inverse; pivoting,1.43,y
+N20,4. Solution of Linear Algebraic Equations,Gauss-Jordan Method,Gauss-Jordan Method,gauss-jordan; gauss jordan,1.43,y
+N21,4. Solution of Linear Algebraic Equations,LU Factorization,Method of factorization,factorization; lu decomposition; doolittle; crout; cholesky,1.43,y
+N22,4. Solution of Linear Algebraic Equations,Jacobi Iteration,Iterative Methods(Jacobi & Gauss-Seidel Iteration),jacobi,1.43,y
+N23,4. Solution of Linear Algebraic Equations,Gauss-Seidel Iteration,Iterative Methods(Jacobi & Gauss-Seidel Iteration),gauss-seidel; gauss seidel,1.43,y
+N24,4. Solution of Linear Algebraic Equations,Power Method (Eigenvalues),Power Method,power method; eigenvalue; eigen value; eigenvector; dominant eigenvalue,1.43,y
+N25,5. Solution of Ordinary Differential Equations,Differential Equations and Initial Value Problems,Introduction to Differential Equations; Initial Value Problem,ordinary differential equation; initial value problem; introduction to differential equations,0.88,y
+N26,5. Solution of Ordinary Differential Equations,Taylor Series Method,Taylor Series Method,taylor series; taylor,0.88,y
+N27,5. Solution of Ordinary Differential Equations,Picard's Method,Picard's Method,picard,0.88,y
+N28,5. Solution of Ordinary Differential Equations,Euler's Method,Euler's Method and Its Accuracy,euler,0.88,y
+N29,5. Solution of Ordinary Differential Equations,Heun's Method,Heun's method,heun; modified euler,0.88,y
+N30,5. Solution of Ordinary Differential Equations,Runge-Kutta Methods,Runge-Kutta Methods,runge-kutta; runge kutta; fourth order; rk4,0.88,y
+N31,5. Solution of Ordinary Differential Equations,Higher Order ODEs,Solution of Higher Order Equations,higher order equations; second order differential equation,0.88,y
+N32,5. Solution of Ordinary Differential Equations,Boundary Value Problems and Shooting Method,Boundary Value Problems; Shooting Method and Its Algorithm,boundary value problem; shooting method,0.88,y
+N33,6. Solution of Partial Differential Equations,PDE Basics and Difference Equations,Introduction to Partial Differential Equations; Deriving Difference Equations,partial differential equation; deriving difference equations; finite difference,1.67,y
+N34,6. Solution of Partial Differential Equations,Laplace Equation,Laplacian Equation and Poisson's Equation,laplace; laplacian; steady-state temperature,1.67,y
+N35,6. Solution of Partial Differential Equations,Poisson Equation,Laplacian Equation and Poisson's Equation,poisson,1.67,y
