@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local Claude Code overrides
+.claude/settings.local.json
+
+# Caches and OCR / extracted text
+.cache/
+*.npy
+data/processed/*/raw_text/
+
+# Raw papers: ignored until we decide they are safe to publish
+data/raw/*
+!data/raw/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
