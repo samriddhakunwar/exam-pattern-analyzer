@@ -128,3 +128,4 @@ logged here, and its numbers are labelled "after seeing the holdout".
 | 2026-12-18 | Charts use Altair instead of the planned Plotly. | It comes with Streamlit and has the tooltips needed, so there is one less dependency. |
 | 2026-12-18 | The optional AI practice paper page is not built. | It needs a paid API key, and the predicted paper already has original sample questions. |
 | 2026-12-18 | No subject selector yet. | Only Numerical Methods has results. |
+| 2026-12-18 | No `packages.txt` and no `secrets.toml.example`. | The deployed app does no OCR and uses no API key. |

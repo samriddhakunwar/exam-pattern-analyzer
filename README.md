@@ -1,5 +1,7 @@
 # Exam Pattern Analyzer
 
+[![tests](https://github.com/samriddhakunwar/exam-pattern-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/samriddhakunwar/exam-pattern-analyzer/actions/workflows/tests.yml)
+
 Given a syllabus and past exam papers for a subject, this project shows topic trends and
 marks weightage, and ranks the topics most likely to appear in the next exam. Each ranking
 comes with an explanation and a backtested accuracy figure.
@@ -9,6 +11,41 @@ It is a study-planning tool. It does not predict exact questions.
 **Status:** questions from 5 Numerical Methods (CACS 252) papers are parsed and mapped to
 topics, and predictions for the Dec 2026 paper were frozen and then
 [compared with the real paper](#holdout-test-dec-2026). Operating System (CACS 251) is paused.
+
+**Live demo:** coming soon. Until then, see [Setup](#setup-windows-python-311) to run it locally.
+
+![Overview page of the app](reports/figures/app_overview.png)
+
+## Results in short
+
+- **Matching questions to topics:** the main topic was right for 20 of 25 labelled questions (80%),
+  and for 7 of 10 on a new paper.
+- **Dec 2026 test:** 6 of 10 predicted topics were asked, against 4.7 for simply counting past topics
+  and 3.2 for random picking.
+- **What that means:** this was one paper and not a fully blind test. There is no good evidence yet
+  that the model beats simple counting. [Details](#holdout-test-dec-2026)
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Syllabus and<br>past papers, PDF] --> B[Extract text]
+    B --> C[Parse questions,<br>marks and topics]
+    C --> D[Match questions<br>to topics]
+    D --> E[Review<br>by hand]
+    E --> F[Features<br>and score]
+    F --> G[Check against<br>baselines]
+    F --> H[Freeze<br>predictions]
+    H --> I[Compare with<br>the real paper]
+    G --> J[Streamlit app]
+    I --> J
+```
+
+Each step is a small module in `src/` that reads and writes CSV files, so every result can be traced
+back. Data decisions and their reasons are in [docs/decisions.md](docs/decisions.md).
+
+**Built with:** Python 3.11, pandas, pdfplumber (PDF text), fastembed (sentence embeddings),
+Streamlit and Altair (app), matplotlib (notebook charts), pytest and GitHub Actions (tests).
 
 ## Setup (Windows, Python 3.11)
 
@@ -39,6 +76,10 @@ streamlit run app/streamlit_app.py
 | Model accuracy | The Dec 2026 test and the check on past papers, against three baselines |
 | Upload your own (beta) | Reads a syllabus and papers (PDF), lets you correct the topics, then shows the same charts |
 | Methodology | Data, matching, score and limitations |
+
+![Topic heatmap page](reports/figures/app_heatmap.png)
+
+![Model accuracy page](reports/figures/app_accuracy.png)
 
 Uploads are processed in memory and not saved. They need selectable text and the Tribhuvan
 University layout (Group B, Group C). Rankings for uploaded subjects are not tested.
@@ -127,6 +168,23 @@ paper. **6 of the 10 predicted topics were asked.**
 The [full report](reports/holdout_report_dec_2026.md) has every question, all measures and who had
 seen the paper. The same results are on the app's accuracy page:
 `streamlit run app/streamlit_app.py`.
+
+## Limitations
+
+- **Very little data:** 5 past papers and one test paper. Small differences mean little.
+- **Not a fully blind test:** see [who had seen the paper](reports/holdout_report_dec_2026.md#who-had-seen-the-paper).
+- **Unknown exam years:** recent papers cannot be given more weight, and trends over time cannot be
+  shown.
+- **Unverified papers:** papers 3–5 are typed copies that may not be real past papers.
+- **Imputed marks:** only paper 2 prints marks per question.
+- **Examiners choose freely:** a new syllabus or a new examiner can break any pattern.
+
+## Future work
+
+- Find more verified papers with known years, then run a true year-by-year backtest.
+- Test predictions for another paper that nobody involved has seen.
+- Match abbreviations and misspellings ("RK", "poison's"), which caused errors on the new paper.
+- Finish Operating System as a second subject.
 
 ## Data notes (Operating System)
 
