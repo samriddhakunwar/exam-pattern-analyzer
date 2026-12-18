@@ -28,9 +28,10 @@ SUBSECTION = re.compile(r"^(.+?) \((\d+) (?:Hrs?\.?|Hours?)\): ?(.*)")
 FILLER = {"introduction", "background", "basic concept", "some"}
 
 PAPER_COLS = ["paper", "year", "exam_type", "group_b_marks", "group_c_marks",
-              "is_verified_past_paper"]
+              "marks_imputed", "is_verified_past_paper"]
 QUESTION_COLS = ["question_id", "subject", "paper", "year", "exam_type", "group", "q_number",
-                 "parent_id", "text", "marks", "marks_breakdown", "question_type",
+                 "parent_id", "text", "marks", "marks_breakdown", "marks_imputed",
+                 "question_type",
                  "source_file", "parse_warning"]
 
 
@@ -103,6 +104,7 @@ def parse_questions(text: str, info: dict[str, str]) -> list[dict[str, str]]:
             questions[-1]["marks"].append(marks[1].replace(" ", ""))
         previous = line
 
+    assumed = info.get("marks_imputed", "") == "true"  # group marks are the usual format, not printed
     rows = []
     for q in questions:
         each = info.get(f"group_{q['group'].lower()}_marks", "")
@@ -117,7 +119,8 @@ def parse_questions(text: str, info: dict[str, str]) -> list[dict[str, str]]:
         else:
             reason = f"marks unreadable [{breakdown}]" if breakdown else "marks not printed"
             total = each
-            q["warnings"].append(f"{reason}, used {each} per question from papers.csv" if each
+            source = "imputed from the usual format" if assumed else "from the group header"
+            q["warnings"].append(f"{reason}, used {each} ({source})" if each
                                  else f"{reason}, left empty")
         stem = " ".join(q["lines"])
         everything = " ".join([stem, *(" ".join(p["lines"]) for p in q["parts"])])
@@ -126,13 +129,14 @@ def parse_questions(text: str, info: dict[str, str]) -> list[dict[str, str]]:
         qid = f"P{info['paper']}-Q{q['number']}"
         rows.append(base | {"question_id": qid, "parent_id": "", "text": stem, "marks": total,
                             "marks_breakdown": breakdown,
+                            "marks_imputed": str(bool(assumed and total and not breakdown)).lower(),
                             "question_type": question_type(everything, total),
                             "parse_warning": "; ".join(q["warnings"])})
         for p in q["parts"]:
             rows.append(base | {"question_id": qid + p["letter"], "parent_id": qid,
                                 "q_number": f"{q['number']}{p['letter']}",
                                 "text": " ".join(p["lines"]), "marks": "", "marks_breakdown": "",
-                                "question_type": "", "parse_warning": ""})
+                                "marks_imputed": "", "question_type": "", "parse_warning": ""})
     return rows
 
 

@@ -7,6 +7,16 @@
 | 2026-12-18 | P1-Q6 marks `[2+3]` and the P4-Q11 allocation row for P0 (`0 0 1 1`) kept. | Confirmed as printed. |
 | 2026-12-18 | P3-Q3 and P3-Q5 use 5 marks each. | Their marks are cut off or missing, but the paper prints `[6×5 = 30]` for the group. |
 | 2026-12-18 | Full question text is not published (`questions.csv` is git-ignored). | The papers are not ours to redistribute. |
+| 2026-12-18 | Papers 4 and 5: 5 marks per Group B question and 10 per Group C question, flagged `marks_imputed=true`. Whole questions only, never sub-parts. | They print no marks. Papers 1–3 all use this format. |
+| 2026-12-18 | Paper 1 (2026) is the newest paper. Years of papers 2–5 are still being looked for and stay empty until known. | Only paper 1 prints its year. |
+
+## Evaluation
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | If the years are found: rolling backtest with at least 3 earlier papers (all papers), and at least 2 for the verified-only run. | With 3 verified papers, a minimum of 3 would leave nothing to test. |
+| 2026-12-18 | If not: the time-ordered test predicts paper 1 from papers 2–5 (verified-only: from papers 2–3), without recency or due features. | Paper 1 is known to be newest, but the order of the others is unknown, so those features cannot be computed. |
+| 2026-12-18 | If not: leave-one-paper-out is added as a secondary evaluation, also without recency or due features. | It uses every paper as a test, but may use later papers to predict earlier ones, so it measures how stable topics are, not forecasting. |
+| 2026-12-18 | Any result based on one test paper, including the verified-only run, is labelled "single test, illustrative" everywhere. | One paper is not evidence of accuracy. |
 
 ## Topics
 Starting point: one topic per semicolon-separated clause of the syllabus (32 topics).

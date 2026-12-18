@@ -67,6 +67,15 @@ def test_unknown_marks_stay_empty():
     assert row["year"] == ""
 
 
+def test_imputed_marks_are_flagged_on_whole_questions_only():
+    text = "Group B\nAttempt any SIX questions\n2. Something?\na) Part\n3. Printed? [2+3]"
+    info = parse.paper_info("4", text) | {"group_b_marks": "5", "marks_imputed": "true"}
+    question, part, printed = parse.parse_questions(text, info)
+    assert (question["marks"], question["marks_imputed"]) == ("5", "true")
+    assert (part["marks"], part["marks_imputed"]) == ("", "")
+    assert (printed["marks"], printed["marks_imputed"]) == ("5", "false")
+
+
 def test_syllabus():
     topics = parse.parse_syllabus("""Course Contents
 Unit 1 Basics 2 Hrs.
