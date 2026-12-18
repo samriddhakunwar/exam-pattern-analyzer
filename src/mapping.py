@@ -83,7 +83,7 @@ def confidence(ranked: list[tuple[str, float]], method: str) -> str:
 
 
 def evaluate(mapped: pd.DataFrame, gold: pd.DataFrame) -> pd.DataFrame:
-    """Accuracy of each method on the hand labels, with and without low-confidence labels."""
+    """Accuracy of each method on the gold labels, with and without low-confidence labels."""
     rows = []
     joined = gold.merge(mapped, on="question_id", validate="one_to_one")
     for label, part in (("all labels", joined), ("without low-confidence labels",
@@ -115,7 +115,7 @@ def is_concept_only(text: str, kind: str) -> str:
 
 
 def run(subject: str) -> None:
-    """Map every question; hand labels replace the model's answer where they exist."""
+    """Map every question; gold labels replace the model's answer where they exist."""
     folder = config.processed_dir(subject)
     read = lambda name: pd.read_csv(folder / name, dtype=str, keep_default_na=False)  # noqa: E731
     questions, topics = read("questions.csv"), read("syllabus_topics.csv")

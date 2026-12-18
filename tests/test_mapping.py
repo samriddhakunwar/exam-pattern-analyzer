@@ -1,7 +1,7 @@
 """Mapping rules on made-up topics and questions (no model download needed)."""
 import pandas as pd
 
-from src import mapping
+from src import config, mapping
 
 TOPICS = pd.DataFrame({"topic_id": ["A", "B", "C"],
                        "keywords": ["bisection", "newton-raphson; n-r method", "simpson's 3/8"]})
@@ -36,3 +36,14 @@ def test_evaluate_counts():
     assert result.loc[("all labels", "hybrid"), ["top1_correct", "top2_correct"]].tolist() == [1, 2]
     assert result.loc[("all labels", "keyword"), "top2_correct"] == 1
     assert result.loc[("without low-confidence labels", "hybrid"), "questions"] == 1
+
+
+def test_reviewed_numerical_methods_mapping():
+    folder = config.processed_dir("numerical_methods")
+    mapped = pd.read_csv(folder / "question_topics.csv", dtype=str)
+    topics = pd.read_csv(folder / "syllabus_topics.csv", dtype=str)
+    assert mapped["question_id"].nunique() == 50
+    assert mapped["topic_id"].isin(topics["topic_id"]).all()
+    assert (mapped["verified"] == "y").all()
+    assert not mapped.duplicated(["question_id", "topic_id"]).any()
+    assert mapped.groupby("question_id").size().max() <= 2

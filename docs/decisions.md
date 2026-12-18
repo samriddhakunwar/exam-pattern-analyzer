@@ -75,7 +75,8 @@ before any question was mapped. A test fails if an ID, unit, name or description
 | Date | Decision | Reason |
 |---|---|---|
 | 2026-12-18 | 25 questions, 5 chosen at random from each paper (fixed seed), up to 2 topics each. | Set in the plan. Sampling by paper keeps all five represented. |
-| 2026-12-18 | Six labels are marked `low-confidence` by the labeller. Accuracy is reported with and without them. | Keeps uncertain labels from hiding or inflating errors. |
+| 2026-12-18 | Six labels are marked `low-confidence`. Accuracy is reported with and without them. | Keeps uncertain labels from hiding or inflating errors. |
+| 2026-12-18 | The labels were drafted with an AI assistant from the question text and reviewed by the project owner, not labelled from scratch by hand as first planned. | They are independent of this project's mapping model, but the README must say how they were made. |
 
 ## Mapping
 | Date | Decision | Reason |
@@ -84,4 +85,5 @@ before any question was mapped. A test fails if an ID, unit, name or description
 | 2026-12-18 | Main topic correct: 20 of 25 (80%), or 16 of 19 (84%) without low-confidence labels. Main topic in the top two: 24 of 25 (96%), or 18 of 19 (95%). | Measured once. Full table in `mapping_accuracy.csv`. |
 | 2026-12-18 | Embeddings alone: 20 of 25 (80%) main topic, 25 of 25 in the top two. Not a clear winner, so the planned keyword-first method is kept. | All 25 gold questions matched a keyword, so the gold set does not test the embedding fallback. |
 | 2026-12-18 | Known weakness: longer keywords score more, so an introductory part ("ill condition") can outrank the method carrying most marks ("Jacobi"). | All 5 main-topic errors are about which of two or three named topics comes first. Every mapping is reviewed by hand, so final labels do not depend on this. |
-| 2026-12-18 | Where a hand label exists, it replaces the model's answer (`method=gold`). | Hand labels are the source of truth. |
+| 2026-12-18 | Where a gold label exists, it replaces the model's answer (`method=gold`). | Reviewed labels are the source of truth. |
+| 2026-12-18 | The other 25 mappings were reviewed. 20 were accepted and 5 changed (`method=reviewed`): P1-Q4 to N07; P2-Q2 to N02, N01; P3-Q10 to N29, N25; P4-Q10 to N11, N21; P5-Q5 to N13, N01. All rows are `verified=y`. | The model picked an introductory part or missed a second method. The accuracy figures above are for the model before this review. |
