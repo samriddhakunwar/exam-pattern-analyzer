@@ -12,7 +12,7 @@ It is a study-planning tool. It does not predict exact questions.
 topics, and predictions for the Dec 2026 paper were frozen and then
 [compared with the real paper](#holdout-test-dec-2026). Operating System (CACS 251) is paused.
 
-**Live demo:** coming soon. Until then, see [Setup](#setup-windows-python-311) to run it locally.
+**Live demo:** https://exam-pattern-analyzer.streamlit.app (it may take a minute to wake up)
 
 ![Overview page of the app](reports/figures/app_overview.png)
 
