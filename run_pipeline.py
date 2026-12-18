@@ -17,6 +17,7 @@ STEPS = {
     "map": "src.mapping",
     "features": "src.features",
     "backtest": "src.backtest",
+    "predict": "src.predict",
 }
 
 

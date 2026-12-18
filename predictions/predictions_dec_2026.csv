@@ -1,0 +1,36 @@
+topic_id,rank,topic_name,unit,score,c_frequency,c_avg_marks,c_group_c_share,c_syllabus_weight,papers_asked,predicted_group,predicted_slot,confidence
+N04,1,Newton-Raphson Method,1. Solution of Nonlinear Equations,0.8271,0.32,0.1446,0.1125,0.25,4.0,C,Q9,High
+N02,2,Bisection Method,1. Solution of Nonlinear Equations,0.7927,0.32,0.1477,0.075,0.25,4.0,B,Q3,High
+N01,3,Errors in Computing,1. Solution of Nonlinear Equations,0.7595,0.4,0.1095,0.0,0.25,5.0,B,Q2,High
+N11,4,Least Squares Fitting (Linear and Non-linear),2. Interpolation and Approximation,0.7163,0.24,0.16,0.15,0.1662,3.0,C,Q10,High
+N21,5,LU Factorization,4. Solution of Linear Algebraic Equations,0.6426,0.16,0.1538,0.15,0.1788,2.0,C,Q11,Medium
+N23,6,Gauss-Seidel Iteration,4. Solution of Linear Algebraic Equations,0.6388,0.16,0.2,0.1,0.1788,2.0,C,,Medium
+N20,7,Gauss-Jordan Method,4. Solution of Linear Algebraic Equations,0.6141,0.32,0.1154,0.0,0.1788,4.0,B,Q5,High
+N22,8,Jacobi Iteration,4. Solution of Linear Algebraic Equations,0.6057,0.08,0.1969,0.15,0.1788,1.0,C,,Low
+N07,9,Lagrange Interpolation,2. Interpolation and Approximation,0.5937,0.24,0.1374,0.05,0.1662,3.0,B,,High
+N05,10,Fixed Point Iteration,1. Solution of Nonlinear Equations,0.5785,0.08,0.0985,0.15,0.25,1.0,C,,Low
+N13,11,Trapezoidal Rule,3. Numerical Differentiation and Integration,0.5612,0.32,0.1,0.0375,0.1038,4.0,B,,High
+N29,12,Heun's Method,5. Solution of Ordinary Differential Equations,0.5431,0.16,0.1231,0.15,0.11,2.0,C,,Medium
+N26,13,Taylor Series Method,5. Solution of Ordinary Differential Equations,0.5246,0.08,0.1846,0.15,0.11,1.0,C,,Low
+N15,14,Simpson's 3/8 Rule,3. Numerical Differentiation and Integration,0.5184,0.08,0.1846,0.15,0.1038,1.0,C,,Low
+N24,15,Power Method (Eigenvalues),4. Solution of Linear Algebraic Equations,0.5061,0.16,0.0923,0.075,0.1788,2.0,B,,Medium
+N25,16,Differential Equations and Initial Value Problems,5. Solution of Ordinary Differential Equations,0.5013,0.24,0.0513,0.1,0.11,3.0,C,,High
+N08,17,Newton Forward/Backward Difference Interpolation,2. Interpolation and Approximation,0.4986,0.24,0.0923,0.0,0.1662,3.0,B,Q4,High
+N34,18,Laplace Equation,6. Solution of Partial Differential Equations,0.4918,0.16,0.1231,0.0,0.2088,2.0,B,Q7,Medium
+N35,19,Poisson Equation,6. Solution of Partial Differential Equations,0.4918,0.16,0.1231,0.0,0.2088,2.0,B,Q8,Medium
+N32,20,Boundary Value Problems and Shooting Method,5. Solution of Ordinary Differential Equations,0.4835,0.16,0.1385,0.075,0.11,2.0,B,,Medium
+N28,21,Euler's Method,5. Solution of Ordinary Differential Equations,0.4731,0.24,0.1231,0.0,0.11,3.0,B,Q6,High
+N18,22,"Matrix Properties, Consistency and Conditioning",4. Solution of Linear Algebraic Equations,0.458,0.08,0.0492,0.15,0.1788,1.0,C,,Low
+N06,23,Interpolation Basics and Errors,2. Interpolation and Approximation,0.4443,0.16,0.0431,0.075,0.1662,2.0,B,,Medium
+N09,24,Newton Divided Difference Interpolation,2. Interpolation and Approximation,0.437,0.16,0.1108,0.0,0.1662,2.0,B,,Medium
+N19,25,Gauss Elimination (incl. Matrix Inverse),4. Solution of Linear Algebraic Equations,0.3818,0.08,0.1231,0.0,0.1788,1.0,B,,Low
+N33,26,PDE Basics and Difference Equations,6. Solution of Partial Differential Equations,0.3811,0.08,0.0923,0.0,0.2088,1.0,B,,Low
+N30,27,Runge-Kutta Methods,5. Solution of Ordinary Differential Equations,0.3777,0.16,0.1077,0.0,0.11,2.0,B,,Medium
+N12,28,Numerical Differentiation,3. Numerical Differentiation and Integration,0.3068,0.08,0.1231,0.0,0.1038,1.0,B,,Low
+N14,29,Simpson's 1/3 Rule,3. Numerical Differentiation and Integration,0.3068,0.08,0.1231,0.0,0.1038,1.0,B,,Low
+N16,30,Romberg Integration,3. Numerical Differentiation and Integration,0.3068,0.08,0.1231,0.0,0.1038,1.0,B,,Low
+N03,31,False Position Method,1. Solution of Nonlinear Equations,0.25,0.0,0.0,0.0,0.25,0.0,B,,Low
+N10,32,Cubic Spline Interpolation,2. Interpolation and Approximation,0.1662,0.0,0.0,0.0,0.1662,0.0,B,,Low
+N27,33,Picard's Method,5. Solution of Ordinary Differential Equations,0.11,0.0,0.0,0.0,0.11,0.0,B,,Low
+N31,34,Higher Order ODEs,5. Solution of Ordinary Differential Equations,0.11,0.0,0.0,0.0,0.11,0.0,B,,Low
+N17,35,Numerical Double Integration,3. Numerical Differentiation and Integration,0.1038,0.0,0.0,0.0,0.1038,0.0,B,,Low

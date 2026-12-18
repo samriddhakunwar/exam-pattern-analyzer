@@ -1,0 +1,36 @@
+topic_id,topic_name,unit,hours,papers_asked,questions,group_c_questions,marks,frequency,avg_marks,group_c_share,syllabus_weight
+N01,Errors in Computing,1. Solution of Nonlinear Equations,2.0,5.0,6.0,0.0,22.25,1.0,0.5477,0.0,1.0
+N02,Bisection Method,1. Solution of Nonlinear Equations,2.0,4.0,4.0,2.0,24.0,0.8,0.7385,0.5,1.0
+N03,False Position Method,1. Solution of Nonlinear Equations,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+N04,Newton-Raphson Method,1. Solution of Nonlinear Equations,2.0,4.0,4.0,3.0,23.5,0.8,0.7231,0.75,1.0
+N05,Fixed Point Iteration,1. Solution of Nonlinear Equations,2.0,1.0,1.0,1.0,4.0,0.2,0.4923,1.0,1.0
+N06,Interpolation Basics and Errors,2. Interpolation and Approximation,1.33,2.0,2.0,1.0,3.5,0.4,0.2154,0.5,0.665
+N07,Lagrange Interpolation,2. Interpolation and Approximation,1.33,3.0,3.0,1.0,16.75,0.6,0.6872,0.3333,0.665
+N08,Newton Forward/Backward Difference Interpolation,2. Interpolation and Approximation,1.33,3.0,3.0,0.0,11.25,0.6,0.4615,0.0,0.665
+N09,Newton Divided Difference Interpolation,2. Interpolation and Approximation,1.33,2.0,2.0,0.0,9.0,0.4,0.5538,0.0,0.665
+N10,Cubic Spline Interpolation,2. Interpolation and Approximation,1.33,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.665
+N11,Least Squares Fitting (Linear and Non-linear),2. Interpolation and Approximation,1.33,3.0,3.0,3.0,19.5,0.6,0.8,1.0,0.665
+N12,Numerical Differentiation,3. Numerical Differentiation and Integration,0.83,1.0,1.0,0.0,5.0,0.2,0.6154,0.0,0.415
+N13,Trapezoidal Rule,3. Numerical Differentiation and Integration,0.83,4.0,4.0,1.0,16.25,0.8,0.5,0.25,0.415
+N14,Simpson's 1/3 Rule,3. Numerical Differentiation and Integration,0.83,1.0,1.0,0.0,5.0,0.2,0.6154,0.0,0.415
+N15,Simpson's 3/8 Rule,3. Numerical Differentiation and Integration,0.83,1.0,1.0,1.0,7.5,0.2,0.9231,1.0,0.415
+N16,Romberg Integration,3. Numerical Differentiation and Integration,0.83,1.0,1.0,0.0,5.0,0.2,0.6154,0.0,0.415
+N17,Numerical Double Integration,3. Numerical Differentiation and Integration,0.83,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.415
+N18,"Matrix Properties, Consistency and Conditioning",4. Solution of Linear Algebraic Equations,1.43,1.0,1.0,1.0,2.0,0.2,0.2462,1.0,0.715
+N19,Gauss Elimination (incl. Matrix Inverse),4. Solution of Linear Algebraic Equations,1.43,1.0,1.0,0.0,5.0,0.2,0.6154,0.0,0.715
+N20,Gauss-Jordan Method,4. Solution of Linear Algebraic Equations,1.43,4.0,4.0,0.0,18.75,0.8,0.5769,0.0,0.715
+N21,LU Factorization,4. Solution of Linear Algebraic Equations,1.43,2.0,2.0,2.0,12.5,0.4,0.7692,1.0,0.715
+N22,Jacobi Iteration,4. Solution of Linear Algebraic Equations,1.43,1.0,1.0,1.0,8.0,0.2,0.9846,1.0,0.715
+N23,Gauss-Seidel Iteration,4. Solution of Linear Algebraic Equations,1.43,2.0,3.0,2.0,16.25,0.4,1.0,0.6667,0.715
+N24,Power Method (Eigenvalues),4. Solution of Linear Algebraic Equations,1.43,2.0,2.0,1.0,7.5,0.4,0.4615,0.5,0.715
+N25,Differential Equations and Initial Value Problems,5. Solution of Ordinary Differential Equations,0.88,3.0,3.0,2.0,6.25,0.6,0.2564,0.6667,0.44
+N26,Taylor Series Method,5. Solution of Ordinary Differential Equations,0.88,1.0,1.0,1.0,7.5,0.2,0.9231,1.0,0.44
+N27,Picard's Method,5. Solution of Ordinary Differential Equations,0.88,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.44
+N28,Euler's Method,5. Solution of Ordinary Differential Equations,0.88,3.0,3.0,0.0,15.0,0.6,0.6154,0.0,0.44
+N29,Heun's Method,5. Solution of Ordinary Differential Equations,0.88,2.0,2.0,2.0,10.0,0.4,0.6154,1.0,0.44
+N30,Runge-Kutta Methods,5. Solution of Ordinary Differential Equations,0.88,2.0,2.0,0.0,8.75,0.4,0.5385,0.0,0.44
+N31,Higher Order ODEs,5. Solution of Ordinary Differential Equations,0.88,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.44
+N32,Boundary Value Problems and Shooting Method,5. Solution of Ordinary Differential Equations,0.88,2.0,2.0,1.0,11.25,0.4,0.6923,0.5,0.44
+N33,PDE Basics and Difference Equations,6. Solution of Partial Differential Equations,1.67,1.0,1.0,0.0,3.75,0.2,0.4615,0.0,0.835
+N34,Laplace Equation,6. Solution of Partial Differential Equations,1.67,2.0,2.0,0.0,10.0,0.4,0.6154,0.0,0.835
+N35,Poisson Equation,6. Solution of Partial Differential Equations,1.67,2.0,2.0,0.0,10.0,0.4,0.6154,0.0,0.835

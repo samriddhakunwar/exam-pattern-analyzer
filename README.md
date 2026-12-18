@@ -7,7 +7,8 @@ comes with an explanation and a backtested accuracy figure.
 It is a study-planning tool. It does not predict exact questions.
 
 **Status:** questions from 5 Numerical Methods (CACS 252) papers are parsed and mapped to
-topics. Predictions come next. Operating System (CACS 251) is paused.
+topics, and predictions for the Dec 2026 paper are made. They have not been tested against that
+paper yet. Operating System (CACS 251) is paused.
 
 ## Setup (Windows, Python 3.11)
 
@@ -52,6 +53,36 @@ the mapping.
 - **One question, several topics (paper 4, Q8).** A short-notes question where students choose
   two of three unrelated subjects. No single topic is right, and the limit of two topics
   leaves one out.
+
+## Predictions for Dec 2026 (Numerical Methods)
+
+- [Predicted paper](predictions/predicted_paper_dec_2026.md) (not an official exam)
+- [All 35 topics ranked](predictions/predictions_dec_2026.csv), with what each feature adds
+- [Analysis notebook](notebooks/eda_numerical_methods.ipynb)
+
+Score = 0.40 × share of papers with the topic + 0.25 × teaching hours + 0.20 × average marks +
+0.15 × share of its questions in Group C. The weights were set by judgement before any result
+was seen, and were not tuned.
+
+**Leave-one-paper-out check.** Each of the 5 papers is predicted from the other 4 (averages):
+
+| | Topics asked that were in the top 10 | Marks covered by the top 10 | Predicted slots asked (of 10) |
+|---|---|---|---|
+| **Model** | 38% | 40% | 5.2 |
+| Frequency only | 41% | 40% | 5.4 |
+| Syllabus hours only | 34% | 36% | 4.5 |
+| Random | 29% | 29% | 3.8 |
+
+**The model beats random, but is not clearly better than counting how often each topic
+appears.** With 5 papers, the differences are too small to mean much. The years are unknown, so
+later papers may be used to predict earlier ones: this shows how stable topics are, not how well
+the model forecasts. Splitting two-topic marks 50/50 instead of 75/25 does not change this
+conclusion.
+
+![Marks per topic in each paper](reports/figures/nm_topic_heatmap.png)
+
+Marks are printed only in paper 2. For the other papers they are imputed (5 per Group B question,
+10 per Group C). Papers 3–5 are typed copies that have not been verified as real past papers.
 
 ## Data notes (Operating System)
 

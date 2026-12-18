@@ -97,3 +97,15 @@ Fixed on 2026-12-18, before any prediction was scored. Nothing here changes afte
 | 2026-12-18 | All other two-topic questions, including the Dec 2026 holdout: 75% of the marks to the main topic, 25% to the second. | Close to paper 2, where the main topic carries 76% on average. |
 | 2026-12-18 | Robustness check: everything is also computed with 50/50 for every two-topic question, paper 2 included. 75/25 is the main result, and one line states whether 50/50 changes the conclusion. | Shows whether results depend on the sharing rule. |
 | 2026-12-18 | Score weights: frequency 0.40, average marks 0.20, Group C share 0.15, syllabus hours 0.25. | Set by judgement, not tuned. Frequency across papers is the most direct evidence; syllabus hours help topics not asked in only 5 papers. |
+| 2026-12-18 | Group C slots go to the 3 topics with the highest score × chance of Group C, then Group B to the next 7 by score × chance of Group B. That chance is pulled towards 3 in 10 when a topic has little history. No topic is used twice. | Simple, and uses each topic's group history without trusting one or two questions too much. |
+| 2026-12-18 | Confidence: High if asked in 3 or more papers, Medium if 2, Low otherwise. | Based only on how much evidence there is. |
+| 2026-12-18 | Metrics are defined at the top of `src/backtest.py`. Baselines are averaged over 1000 random orders of tied topics. The syllabus baseline uses hours directly for unit shares. | Ties would otherwise be decided by topic order, and the baselines should be as strong as possible. |
+
+## Leave-one-paper-out results
+Run on 2026-12-18 after the rules above were fixed. Nothing was tuned afterwards.
+
+| Date | Finding | Consequence |
+|---|---|---|
+| 2026-12-18 | Model vs frequency baseline: topics in the top 10, 38% vs 41%; marks covered by the top 10, 40% vs 40%; predicted slots asked, 5.2 vs 5.4 of 10. Random: 29%, 29%, 3.8. | The model beats random but is not clearly better than counting how often topics appear. Reported as it is. |
+| 2026-12-18 | 50/50 marks rule: the conclusion is the same. 9 of the top 10 topics match, and one predicted slot changes (trapezoidal rule instead of bisection). | 75/25 stays the main result. |
+| 2026-12-18 | The predicted paper has no integration question, although the trapezoidal rule is in 4 of 5 papers, and has both Laplace and Poisson, which never appear in the same past paper. | Known weaknesses of the slot rule. Not changed, because fixing them after seeing results would be tuning. |

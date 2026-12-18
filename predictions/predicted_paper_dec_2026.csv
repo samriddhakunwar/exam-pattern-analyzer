@@ -1,0 +1,11 @@
+group,q_number,marks,topic_id,method,question_type,topic_rank,confidence,sample_question
+B,2,5,N01,Errors in Computing,numerical,3,High,"Define absolute, relative and percentage error. If 22.4567 is rounded to 22.46, find its absolute and relative errors."
+B,3,5,N02,Bisection Method,numerical,2,High,"Use the bisection method to find the root of x³ + x − 5 = 0 that lies between 1 and 2, correct to two decimal places."
+B,4,5,N08,Newton Forward/Backward Difference Interpolation,theory,17,High,"State Newton's backward difference interpolation formula. Explain, with a difference table, when you would choose it instead of the forward formula."
+B,5,5,N20,Gauss-Jordan Method,numerical,7,High,"Solve by the Gauss-Jordan method: x + 2y + z = 8, 2x + 3y + 4z = 20, 4x + 3y + 2z = 16."
+B,6,5,N28,Euler's Method,numerical,21,High,"Given dy/dx = x − y and y(0) = 2, estimate y(0.3) by Euler's method with step size 0.1."
+B,7,5,N34,Laplace Equation,numerical,18,Medium,A square plate is divided into 3 × 3 equal cells. Its top edge is kept at 100°C and the other three edges at 0°C. Use Laplace's equation to find the temperature at the four interior points.
+B,8,5,N35,Poisson Equation,numerical,19,Medium,"Solve ∇²u = x + y on the square 0 ≤ x, y ≤ 3 with u = 0 on the boundary, using a grid of step size 1."
+C,9,10,N04,Newton-Raphson Method,numerical,1,High,"Explain the Newton-Raphson method and the conditions under which it fails. Use it to find a root of cos x − x = 0, correct to four decimal places, starting from x = 0.5."
+C,10,10,N11,Least Squares Fitting (Linear and Non-linear),numerical,4,High,"What is regression? Fit the line y = a + bx to the data below by least squares and estimate y at x = 6. (x: 1, 2, 3, 4, 5; y: 3.1, 4.9, 7.2, 8.8, 11.1)"
+C,11,10,N21,LU Factorization,numerical,5,Medium,"How does LU factorization solve a linear system? Apply Doolittle's method to 2x + y + z = 7, 4x + 3y + z = 13, 2x + 3y + 5z = 23."
