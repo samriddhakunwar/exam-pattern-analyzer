@@ -1,0 +1,7 @@
+gold_set,method,questions,top1_correct,top1_accuracy,top2_correct,top2_accuracy,topic_precision,topic_recall
+all labels,keyword,25,20,0.8,24,0.96,0.861,0.838
+all labels,embedding,25,20,0.8,25,1.0,0.875,0.757
+all labels,hybrid,25,20,0.8,24,0.96,0.861,0.838
+without low-confidence labels,keyword,19,16,0.842,18,0.947,0.88,0.88
+without low-confidence labels,embedding,19,15,0.789,19,1.0,0.917,0.88
+without low-confidence labels,hybrid,19,16,0.842,18,0.947,0.88,0.88

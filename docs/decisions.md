@@ -75,3 +75,13 @@ before any question was mapped. A test fails if an ID, unit, name or description
 | Date | Decision | Reason |
 |---|---|---|
 | 2026-12-18 | 25 questions, 5 chosen at random from each paper (fixed seed), up to 2 topics each. | Set in the plan. Sampling by paper keeps all five represented. |
+| 2026-12-18 | Six labels are marked `low-confidence` by the labeller. Accuracy is reported with and without them. | Keeps uncertain labels from hiding or inflating errors. |
+
+## Mapping
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | Mapping uses keywords first, then embeddings (`all-MiniLM-L6-v2` through `fastembed`) for questions that name no method. Rules and cut-offs were set before scoring and were not changed afterwards. | Tuning on 25 labels would overstate accuracy. |
+| 2026-12-18 | Main topic correct: 20 of 25 (80%), or 16 of 19 (84%) without low-confidence labels. Main topic in the top two: 24 of 25 (96%), or 18 of 19 (95%). | Measured once. Full table in `mapping_accuracy.csv`. |
+| 2026-12-18 | Embeddings alone: 20 of 25 (80%) main topic, 25 of 25 in the top two. Not a clear winner, so the planned keyword-first method is kept. | All 25 gold questions matched a keyword, so the gold set does not test the embedding fallback. |
+| 2026-12-18 | Known weakness: longer keywords score more, so an introductory part ("ill condition") can outrank the method carrying most marks ("Jacobi"). | All 5 main-topic errors are about which of two or three named topics comes first. Every mapping is reviewed by hand, so final labels do not depend on this. |
+| 2026-12-18 | Where a hand label exists, it replaces the model's answer (`method=gold`). | Hand labels are the source of truth. |
