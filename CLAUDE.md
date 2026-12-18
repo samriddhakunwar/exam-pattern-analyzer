@@ -40,8 +40,12 @@ before every phase).
 - `streamlit run app/streamlit_app.py`
 
 ## Decisions
-- `data/raw/` is never committed. Cleaned CSVs in `data/processed/` are, for the demo app;
-  the README credits the source.
+- `data/raw/` and anything with full question text (`questions.csv`, raw text) are never
+  committed. Only derived data (topics, marks, mappings by question ID) is published.
+- Topic changes and other data decisions are logged with reasons in `docs/decisions.md`.
+  Topics are frozen before the gold set is made.
+- Papers with `is_verified_past_paper=false` stay in, but the backtest is reported with
+  and without them.
 - No `pdf2image`: `pdfplumber` renders pages for OCR, which is an optional extra.
 - `papers.csv` holds each paper's year, exam type and marks per question. The user fills in
   what the papers don't print.

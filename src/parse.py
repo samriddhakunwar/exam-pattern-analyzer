@@ -27,7 +27,8 @@ UNIT = re.compile(r"^Unit (\d+) (.+?) (\d+) Hrs?\.?$")
 SUBSECTION = re.compile(r"^(.+?) \((\d+) (?:Hrs?\.?|Hours?)\): ?(.*)")
 FILLER = {"introduction", "background", "basic concept", "some"}
 
-PAPER_COLS = ["paper", "year", "exam_type", "group_b_marks", "group_c_marks"]
+PAPER_COLS = ["paper", "year", "exam_type", "group_b_marks", "group_c_marks",
+              "is_verified_past_paper"]
 QUESTION_COLS = ["question_id", "subject", "paper", "year", "exam_type", "group", "q_number",
                  "parent_id", "text", "marks", "marks_breakdown", "question_type",
                  "source_file", "parse_warning"]

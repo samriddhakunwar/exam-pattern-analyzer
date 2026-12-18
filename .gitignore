@@ -18,7 +18,9 @@ __pycache__/
 # Caches and OCR / extracted text
 .cache/
 *.npy
+# Full question text is not redistributed
 data/processed/*/raw_text/
+data/processed/*/questions.csv
 *.new.csv
 
 # Raw papers: ignored until we decide they are safe to publish

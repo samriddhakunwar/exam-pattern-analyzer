@@ -22,3 +22,8 @@ Put the syllabus and papers in `data/raw/<subject>/`, then run a step:
 ```powershell
 python run_pipeline.py extract --subject <subject>
 ```
+
+## Data source
+
+Question papers: Tribhuvan University, FOHSS (BCA, CACS 251). Copies obtained via Uni
+Bytes. Full question text is not redistributed; only derived topic-level data is published.
