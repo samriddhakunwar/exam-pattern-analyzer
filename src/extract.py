@@ -1,5 +1,6 @@
 """PDF -> raw text, saved per file so papers are never re-read (or re-OCRed)."""
 import sys
+from pathlib import Path
 
 import pdfplumber
 
@@ -20,9 +21,18 @@ def ocr_page(page: pdfplumber.page.Page) -> str:
         return ""
 
 
+def list_pdfs(folder: Path) -> list[Path]:
+    """PDFs to extract. Sealed holdout papers (HOLDOUT in the name) are never opened here."""
+    pdfs = sorted(folder.glob("*.pdf"))
+    for path in pdfs:
+        if "holdout" in path.name.lower():
+            print(f"{path.name}: sealed holdout, skipped")
+    return [path for path in pdfs if "holdout" not in path.name.lower()]
+
+
 def run(subject: str) -> None:
     """Extract every PDF of a subject to data/processed/<subject>/raw_text/<name>.txt."""
-    pdfs = sorted(config.raw_dir(subject).glob("*.pdf"))
+    pdfs = list_pdfs(config.raw_dir(subject))
     if not pdfs:
         raise FileNotFoundError(f"No PDF files in {config.raw_dir(subject)}")
     out_dir = config.processed_dir(subject) / "raw_text"

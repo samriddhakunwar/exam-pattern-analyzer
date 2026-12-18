@@ -43,3 +43,17 @@ shared equally between the section's topics (shared again after each split or me
 **Status: frozen on 2026-12-18 with 35 topics**, before the gold set was made and before any
 question was mapped. A test fails if an ID, unit, name or description changes. Keywords
 can still be edited.
+
+# Decision log: Numerical Methods (CACS 252)
+
+Plan: `docs/NM_PLAN.md`. Operating System is paused while this is done.
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | The Dec 2026 paper is a sealed holdout. `numerical_methods_dec_2026_HOLDOUT.pdf` was already in `data/raw/numerical_methods/` when work started. Only its name and size were seen; it was not opened. The extract step now skips any PDF with "holdout" in its name. | Predictions must be frozen before anything from that paper is used. |
+| 2026-12-18 | Papers 1–5 are treated as unordered and older than Dec 2026. | No paper shows its year. |
+| 2026-12-18 | Papers 1, 3, 4 and 5: marks imputed as 5 (Group B) and 10 (Group C) on whole questions, `marks_imputed=true`. | Only paper 2 prints marks for each question. |
+| 2026-12-18 | Papers 3–5 are `is_verified_past_paper=false`. | They are typed copies from a notes provider. |
+| 2026-12-18 | P3-Q8 and P4-Q10 (part a) are `has_missing_data=true`. They are kept and mapped by topic only. | The figure is illegible and the data table is not printed. |
+| 2026-12-18 | P4-Q8's parts, printed a), a), b), are labelled a, b, c. | Question IDs must be unique. |
+| 2026-12-18 | Question types are numerical, theory or program (algorithm/program), set by simple wording rules. | The predicted paper needs these three types. |

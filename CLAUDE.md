@@ -49,3 +49,5 @@ before every phase).
 - No `pdf2image`: `pdfplumber` renders pages for OCR, which is an optional extra.
 - `papers.csv` holds each paper's year, exam type and marks per question. The user fills in
   what the papers don't print.
+- **Sealed holdout:** never open, parse, search or ask for a file with HOLDOUT in its name
+  until the predictions are committed and tagged (`docs/NM_PLAN.md`, Phase NM-4 step 3).

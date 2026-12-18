@@ -1,0 +1,6 @@
+paper,year,exam_type,group_b_marks,group_c_marks,marks_imputed,is_verified_past_paper
+1,,,5,10,true,true
+2,,,5,10,false,true
+3,,,5,10,true,false
+4,,,5,10,true,false
+5,,,5,10,true,false

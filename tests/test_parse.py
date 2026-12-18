@@ -1,7 +1,7 @@
 """Parser checks on made-up text (not real exam questions)."""
 import pytest
 
-from src import parse
+from src import extract, parse
 
 PAPER = """Year: 2001 · Batch: 1999
 Group B
@@ -74,6 +74,55 @@ def test_imputed_marks_are_flagged_on_whole_questions_only():
     assert (question["marks"], question["marks_imputed"]) == ("5", "true")
     assert (part["marks"], part["marks_imputed"]) == ("", "")
     assert (printed["marks"], printed["marks_imputed"]) == ("5", "false")
+
+
+def test_inline_parts_missing_data_and_repeated_labels():
+    text = """Group C
+Attempt any TWO questions.
+9. a) Fit something to the following made-up set of numbers using some kind of
+Method.
+[No data is printed in the source for part a)]
+b) Solve the equations:
+x+y=1
+x-y=2
+10. Short note on:
+a) One
+a) Two
+b) Three
+11. Distance at time 2.37 [2.5+7.5]
+[Figure: made-up mesh; values
+not legible]"""
+    rows = {r["question_id"]: r for r in parse.parse_questions(text, parse.paper_info("1", text))}
+    assert list(rows) == ["P1-Q9", "P1-Q9a", "P1-Q9b", "P1-Q10", "P1-Q10a", "P1-Q10b",
+                          "P1-Q10c", "P1-Q11"]
+    assert rows["P1-Q9a"]["text"].endswith("some kind of Method.")
+    assert rows["P1-Q9b"]["text"] == "Solve the equations: x+y=1 x-y=2"
+    missing = [i for i, r in rows.items() if r["has_missing_data"] == "true"]
+    assert missing == ["P1-Q9", "P1-Q9a", "P1-Q11"]
+    assert "printed as 'a)' is labelled b" in rows["P1-Q10"]["parse_warning"]
+    assert rows["P1-Q11"]["marks"] == "10"
+
+
+@pytest.mark.parametrize("text, kind", [
+    ("Write an algorithm and program for X.", "program"),
+    ("Find a root of x=1", "numerical"),
+    ("Define X. Explain its types.", "theory")])
+def test_question_kind(text, kind):
+    assert parse.question_type(text, "") == kind
+
+
+def test_holdout_is_never_listed(tmp_path):
+    for name in ("a.pdf", "a_HOLDOUT.pdf", "holdout_b.pdf"):
+        (tmp_path / name).touch()
+    assert [p.name for p in extract.list_pdfs(tmp_path)] == ["a.pdf"]
+
+
+def test_comma_separated_syllabus():
+    topics = parse.parse_syllabus("""Course Contents
+Unit 1 Basics 3 Hrs.
+Introduction, Apples (Red, Green); Pears, Plums.
+Laboratory Works""", ";,")
+    assert [t["description"] for t in topics] == ["Apples (Red, Green)", "Pears", "Plums"]
 
 
 def test_syllabus():

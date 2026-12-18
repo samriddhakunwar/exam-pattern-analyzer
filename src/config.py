@@ -6,6 +6,9 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
 
+# Syllabus punctuation that separates topics. Numerical Methods lists one method per comma.
+TOPIC_SEPARATORS = {"numerical_methods": ";,"}
+
 
 def check_subject(subject: str) -> str:
     """Return `subject` if it is a safe folder name (lowercase letters, digits, - and _)."""
