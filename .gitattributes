@@ -1,0 +1,2 @@
+# Store and check out text files with LF, so diffs show only real changes
+* text=auto eol=lf

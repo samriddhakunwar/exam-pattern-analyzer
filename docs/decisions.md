@@ -87,3 +87,13 @@ before any question was mapped. A test fails if an ID, unit, name or description
 | 2026-12-18 | Known weakness: longer keywords score more, so an introductory part ("ill condition") can outrank the method carrying most marks ("Jacobi"). | All 5 main-topic errors are about which of two or three named topics comes first. Every mapping is reviewed by hand, so final labels do not depend on this. |
 | 2026-12-18 | Where a gold label exists, it replaces the model's answer (`method=gold`). | Reviewed labels are the source of truth. |
 | 2026-12-18 | The other 25 mappings were reviewed. 20 were accepted and 5 changed (`method=reviewed`): P1-Q4 to N07; P2-Q2 to N02, N01; P3-Q10 to N29, N25; P4-Q10 to N11, N21; P5-Q5 to N13, N01. All rows are `verified=y`. | The model picked an introductory part or missed a second method. The accuracy figures above are for the model before this review. |
+
+## Scoring rules
+Fixed on 2026-12-18, before any prediction was scored. Nothing here changes after the freeze.
+
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | Two-topic questions in paper 2 use the printed marks: P2-Q2 N02 4, N01 1; P2-Q3 N09 4, N06 1; P2-Q9 N22 8, N18 2; P2-Q10 N07 8, N11 2; P2-Q11 N04 6, N05 4. | The paper prints marks for each part. |
+| 2026-12-18 | All other two-topic questions, including the Dec 2026 holdout: 75% of the marks to the main topic, 25% to the second. | Close to paper 2, where the main topic carries 76% on average. |
+| 2026-12-18 | Robustness check: everything is also computed with 50/50 for every two-topic question, paper 2 included. 75/25 is the main result, and one line states whether 50/50 changes the conclusion. | Shows whether results depend on the sharing rule. |
+| 2026-12-18 | Score weights: frequency 0.40, average marks 0.20, Group C share 0.15, syllabus hours 0.25. | Set by judgement, not tuned. Frequency across papers is the most direct evidence; syllabus hours help topics not asked in only 5 papers. |
