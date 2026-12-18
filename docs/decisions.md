@@ -10,6 +10,13 @@
 | 2026-12-18 | Papers 4 and 5: 5 marks per Group B question and 10 per Group C question, flagged `marks_imputed=true`. Whole questions only, never sub-parts. | They print no marks. Papers 1–3 all use this format. |
 | 2026-12-18 | Paper 1 (2026) is the newest paper. Years of papers 2–5 are still being looked for and stay empty until known. | Only paper 1 prints its year. |
 
+## Gold set
+| Date | Decision | Reason |
+|---|---|---|
+| 2026-12-18 | P1-Q8, P2-Q6, P3-Q9, P4-Q4, P4-Q5 and P4-Q10 are left out. | Their suggested topics were shown to the labeller while T16/T17 were discussed, so their labels would not be independent. |
+| 2026-12-18 | All 44 other questions are labelled by hand, not a sample of 40. | Only 4 more to label, and no sampling is needed. |
+| 2026-12-18 | Question text stays in a git-ignored sheet. Only question IDs and topic labels are published. | Question text is not redistributed. |
+
 ## Evaluation
 | Date | Decision | Reason |
 |---|---|---|

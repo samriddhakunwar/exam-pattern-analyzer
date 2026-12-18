@@ -21,6 +21,7 @@ __pycache__/
 # Full question text is not redistributed
 data/processed/*/raw_text/
 data/processed/*/questions.csv
+data/processed/*/gold_sheet.csv
 *.new.csv
 
 # Raw papers: ignored until we decide they are safe to publish
