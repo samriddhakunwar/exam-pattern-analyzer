@@ -15,7 +15,8 @@ study-planning tool and does not predict exact questions.
 
 **Contents:** [Key results](#key-results) · [How it works](#how-it-works) · [The app](#the-app) ·
 [Run it yourself](#run-it-yourself) · [Project structure](#project-structure) ·
-[Method and evaluation](#method-and-evaluation) · [Limitations](#limitations) ·
+[Method and evaluation](#method-and-evaluation) · [What I learned](#what-i-learned) ·
+[Limitations](#limitations) ·
 [Future work](#future-work) · [Data source](#data-source)
 
 ## Key results
@@ -228,6 +229,23 @@ paper. **6 of the 10 predicted topics were asked.**
 
 The [full report](reports/holdout_report_dec_2026.md) has every question, all measures and who had
 seen the paper.
+
+## What I learned
+
+- **A simple baseline can be hard to beat.** My weighted score did about as well as counting how
+  often each topic appeared: 5.2 against 5.4 topics of 10 on past papers, and 6 against 4.7 on the
+  Dec 2026 paper. Frequency is already the largest part of the score, and 5 papers are too few to
+  show whether the other parts help. Without the baseline, "6 of 10" would have looked like a success.
+- **Accuracy on familiar data can flatter a method.** Topic matching got 20 of 25 (80%) on papers
+  that had been read before the keywords were written, but 7 of 10 on a new one. It missed "RK" (the
+  keywords had "Runge-Kutta" and "rk4") and the misspelling "poison's", and put the two topics of one question in the wrong
+  order. With 10 questions, the drop itself could be chance, but the errors show what to fix.
+- **A model can be good at one thing and poor at another.** It ranked useful topics near the top, but
+  teaching hours alone predicted each unit's share of the marks much better (average error of 2.0
+  points, against 7.7). It also predicted no integration question, and one was worth 10 marks.
+- **Freezing predictions is not the same as a blind test.** The git tag records what was predicted
+  before scoring. It cannot remove the influence of people and tools that had already seen
+  the paper, so next time I would use a paper nobody involved has seen.
 
 ## Limitations
 
