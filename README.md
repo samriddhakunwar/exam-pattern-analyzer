@@ -9,7 +9,9 @@ study-planning tool and does not predict exact questions.
 
 **[Open the live demo](https://exam-pattern-analyzer.streamlit.app)** (it may take a minute to wake up)
 
-![Overview page of the app](reports/figures/app_overview.png)
+![Walkthrough of the app](docs/media/demo.gif)
+
+*1-minute walkthrough (sped up). [Full video, MP4](docs/media/demo.mp4)*
 
 **Contents:** [Key results](#key-results) · [How it works](#how-it-works) · [The app](#the-app) ·
 [Run it yourself](#run-it-yourself) · [Project structure](#project-structure) ·
@@ -70,6 +72,8 @@ University layout (Group B, Group C). Rankings for uploaded subjects are not tes
 <details>
 <summary>More screenshots</summary>
 
+![Overview page of the app](reports/figures/app_overview.png)
+
 ![Topic heatmap page](reports/figures/app_heatmap.png)
 
 ![Model accuracy page](reports/figures/app_accuracy.png)
@@ -91,6 +95,10 @@ streamlit run app/streamlit_app.py
 ```
 
 Run the tests with `python -m pytest`.
+
+To re-record the demo, start the app with
+`streamlit run app/streamlit_app.py --client.toolbarMode viewer`, then run
+`python scripts/record_demo.py` (needs Playwright with Chromium, and ffmpeg).
 
 ### The pipeline
 
